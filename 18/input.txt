@@ -1,0 +1,5 @@
+BasicClothes	Top	M	100.0	Gray
+Pants	Chino	L	500.0	Black	104.0
+Shirts	Casual	S	300.0	Blue	false
+Jeans	Denim	XL	900.0	Navy	108.0	350
+FormalShirt	Classic	M	700.0	White	true	40.0
