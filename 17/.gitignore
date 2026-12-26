@@ -1,0 +1,10 @@
+/task/
+/target/
+*.class
+*.tmp
+/.idea/
+*.iml
+/.vscode/
+/.settings/
+/.classpath
+/.project
